@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+.DS_Store
+.env
+data/
+*.xlsx
+*.tsv
+*.csv
+!results/archive.csv
