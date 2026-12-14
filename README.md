@@ -15,7 +15,7 @@ The two views give the same expected size, approximately **2.96 labels**. The ba
 |---|---|---|
 | Can I calculate the probability of including each label without sampling a fine grid? | [01 · Label inclusion](notebooks/01_label_inclusion.ipynb) | Exact integration, followed by a direct numerical check |
 | How much variation remains after integration? | [02 · Fold study](notebooks/02_fold_study.ipynb) | Archived summaries plus a fresh paired simulation |
-| What happened on high-dimensional data? | [Single-split case study](results/case-study.md) | Aggregate results and limits of the comparison |
+| Did five-fold CV+ give smaller prediction sets? | [Gene expression case study](results/case-study.md) | One split per dataset, with [results at three coverage targets](results/genomics-5fold.csv) |
 
 ## What I found
 
@@ -45,7 +45,7 @@ For interactive use, install JupyterLab in the same environment with `python -m 
 
 The integration function and archived statistics come from my two *Classification Simulation Random Prediction Set* notebooks. This edition includes a refactored simulation driver, explanatory examples, figures and tests. It fixes the random streams, uses stable label ordering for tied probabilities and shares test draws across fold counts. In the historical notebooks the center seed alone did not fix all of these draws. Fresh runs illustrate the design and will generally differ from the archived numbers.
 
-The original study started with a question about the gap between the coverage bound for CV+ and observed coverage. These experiments give empirical evidence only. They do not establish a stronger bound. The [case study](results/case-study.md) summarizes saved outputs separately from the runnable synthetic experiments.
+The original study started with a question about the gap between the coverage bound for CV+ and observed coverage. These experiments give empirical evidence only. They do not establish a stronger bound. The [gene expression case study](results/case-study.md) uses archived five-fold CV+ results from my November 2026 lab presentation. The fold counts in the synthetic experiments vary by design.
 
 ## Reading
 

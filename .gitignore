@@ -9,3 +9,4 @@ data/
 *.tsv
 *.csv
 !results/archive.csv
+!results/genomics-5fold.csv

@@ -1,0 +1,19 @@
+dataset,train_n,test_n,features,method,outer_folds,tuning_folds,selection_rule,alpha,coverage,mean_set_size
+TCGA Pan-Cancer,640,161,20531,Split-Conformal,,3,1-SE,0.01,1.0000,1.0870
+TCGA Pan-Cancer,640,161,20531,CV+,5,3,1-SE,0.01,1.0000,1.1118
+TCGA Pan-Cancer,640,161,20531,Split-Conformal,,3,1-SE,0.05,1.0000,1.0373
+TCGA Pan-Cancer,640,161,20531,CV+,5,3,1-SE,0.05,1.0000,1.0373
+TCGA Pan-Cancer,640,161,20531,Split-Conformal,,3,1-SE,0.10,1.0000,1.0186
+TCGA Pan-Cancer,640,161,20531,CV+,5,3,1-SE,0.10,0.9938,1.0186
+Breast Cancer,120,31,54675,Split-Conformal,,3,1-SE,0.01,0.9677,1.5484
+Breast Cancer,120,31,54675,CV+,5,3,1-SE,0.01,1.0000,2.1613
+Breast Cancer,120,31,54675,Split-Conformal,,3,1-SE,0.05,0.9677,1.5484
+Breast Cancer,120,31,54675,CV+,5,3,1-SE,0.05,1.0000,1.4516
+Breast Cancer,120,31,54675,Split-Conformal,,3,1-SE,0.10,0.9677,1.5484
+Breast Cancer,120,31,54675,CV+,5,3,1-SE,0.10,1.0000,1.2581
+Brain Tumor,104,26,54675,Split-Conformal,,3,1-SE,0.01,0.9615,1.4615
+Brain Tumor,104,26,54675,CV+,5,3,1-SE,0.01,1.0000,4.3077
+Brain Tumor,104,26,54675,Split-Conformal,,3,1-SE,0.05,0.9615,1.4615
+Brain Tumor,104,26,54675,CV+,5,3,1-SE,0.05,0.9615,1.5000
+Brain Tumor,104,26,54675,Split-Conformal,,3,1-SE,0.10,0.9615,1.4615
+Brain Tumor,104,26,54675,CV+,5,3,1-SE,0.10,0.9615,1.2692
